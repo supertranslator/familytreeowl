@@ -23,7 +23,7 @@ User-agent: Viber
 User-agent: Pinterestbot
 User-agent: redditbot
 User-agent: vkShare
-Disallow:
+Allow: /
 
 # The programs that collect pages for AI. Some obey only their own name.
 User-agent: GPTBot
