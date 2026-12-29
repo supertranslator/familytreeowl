@@ -7,6 +7,24 @@ User-agent: YandexBot
 User-agent: Applebot
 Disallow:
 
+# These draw the small preview when a person shares the address in a message or a post. They are not search engines.
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Slackbot
+User-agent: Slackbot-LinkExpanding
+User-agent: Slack-ImgProxy
+User-agent: Discordbot
+User-agent: SkypeUriPreview
+User-agent: Viber
+User-agent: Pinterestbot
+User-agent: redditbot
+User-agent: vkShare
+Disallow:
+
 # The programs that collect pages for AI. Some obey only their own name.
 User-agent: GPTBot
 User-agent: OAI-SearchBot
