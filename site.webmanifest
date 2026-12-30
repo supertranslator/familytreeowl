@@ -1,7 +1,7 @@
 {
   "name": "Family Tree Owl",
   "short_name": "Family Tree Owl",
-  "description": "Find your ancestors in old documents.",
+  "description": "Find your ancestors in historical archives.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
