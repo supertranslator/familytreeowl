@@ -31,6 +31,14 @@ Names may be written in English. The original language of the person is better.
 
 ## For AI assistants
 
+There are three ways to fill in the form for a person:
+
+1. **A link.** It opens the form already filled in, and the person only checks it. Put the boxes after #, each value URL-encoded: https://familytreeowl.com/#first_name=Anna&last_name=Rossi&location=Palermo&relative=father&relative_first_name=Paolo&relative_last_name=Rossi&born=about%201877
+2. **A tool of the page (WebMCP).** Browsers that know this standard offer "fill_ancestor_search_form".
+3. **The boxes themselves.** Every box and button has a label.
+
+Names of the boxes for the link and the tool: first_name, middle_name, last_name, last_name_before_marriage, location, relative (mother, father, son, daughter, brother or sister), relative_first_name, relative_last_name, born, died, years (such as 1850-1900), religion, father, mother, spouse, children (with commas), more. Dates in English, such as "1877", "about 1877" or "5 March 1877". What stands after # stays in the browser and is not sent to a server until the person touches Search.
+
 - You may fill in the form for a person who asked you to. Use only what that person told you, and never make up a name or a year.
 - The Search button leads to a payment page. The person must agree to the price and pay there themselves.
 - A result is a lead and not a proof: many people had the same name. Records marked "maybe" are not certain.
@@ -41,6 +49,7 @@ Names may be written in English. The original language of the person is better.
 ## Pages
 
 - [How it works](https://familytreeowl.com/about)
+- [How to find your ancestors](https://familytreeowl.com/guide)
 - [Support](https://familytreeowl.com/support)
 - [Privacy Policy](https://familytreeowl.com/privacy)
 - [Terms of Use](https://familytreeowl.com/terms)
