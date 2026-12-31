@@ -50,6 +50,7 @@ Names of the boxes for the link and the tool: first_name, middle_name, last_name
 
 - [How it works](https://familytreeowl.com/about)
 - [How to find your ancestors](https://familytreeowl.com/guide)
+- [Give a search as a gift](https://familytreeowl.com/gift)
 - [Support](https://familytreeowl.com/support)
 - [Privacy Policy](https://familytreeowl.com/privacy)
 - [Terms of Use](https://familytreeowl.com/terms)
