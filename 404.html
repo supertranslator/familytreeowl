@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Family Tree Owl</title>
-    <meta name="description" content="Enter a name, a place and a rough year. Family Tree Owl looks through archives, old books and newspapers from all over the world and shows you the original page." />
+    <title>Find your ancestors in historical archives | Family Tree Owl</title>
+    <meta name="description" content="Enter a name, a place and a rough year. Family Tree Owl looks through archives, old books and newspapers from all over the world and shows you the original pages." />
     <meta name="theme-color" content="#EAF2FF" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -12,8 +12,8 @@
     <!-- What people see when somebody shares the address in a message or on a social network. The picture needs its full address. If it changes, give it a new name: the networks keep the old one for a long time. -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Family Tree Owl" />
-    <meta property="og:title" content="Family Tree Owl: find your ancestors in historical archives" />
-    <meta property="og:description" content="Enter a name, a place and a rough year. We look through archives, old books and newspapers from all over the world and show you the original page." />
+    <meta property="og:title" content="Family Tree Owl: Find your ancestors in historical archives" />
+    <meta property="og:description" content="Enter a name, a place and a rough year. Family Tree Owl looks through archives, old books and newspapers from all over the world and shows you the original pages." />
     <meta property="og:url" content="https://familytreeowl.com/" />
     <meta property="og:image" content="https://familytreeowl.com/share-2.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
@@ -38,13 +38,21 @@
         height: 100%;
         flex: 1;
       }
+      /* What stands there until the app has loaded, and for programs that never load it. */
+      #intro { box-sizing: border-box; width: 100%; max-width: 640px; margin: 0 auto; padding: 96px 24px 24px; color: #0b2545; font: 18px/1.5 ui-rounded, -apple-system, system-ui, sans-serif; }
+      /* Shown only when loading takes long, so it does not flash up. */
+      .js #intro { opacity: 0; animation: appear 0.2s 2s forwards; }
+      @keyframes appear { to { opacity: 1; } }
+      #intro h1 { margin: 0 0 12px; font-size: 32px; line-height: 1.2; }
+      #intro a { color: #0a4ac2; }
       /* In Hebrew, English names and titles begin at the right too. What the app centers (this class is made by React Native) stays in the middle. */
       :where([dir="rtl"]) [dir="auto"]:not(.r-q4m81j) { text-align: right; }
     </style>
-  <link rel="icon" href="/favicon.ico"/><meta name="robots" content="noindex, nofollow"/></head>
+  <link rel="icon" href="/favicon.ico"/><link rel="canonical" href="https://familytreeowl.com/"><link rel="alternate" hreflang="x-default" href="https://familytreeowl.com/"><link rel="alternate" hreflang="en" href="https://familytreeowl.com/"><link rel="alternate" hreflang="uk" href="https://familytreeowl.com/uk/"><link rel="alternate" hreflang="ru" href="https://familytreeowl.com/ru/"><link rel="alternate" hreflang="he" href="https://familytreeowl.com/he/"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://familytreeowl.com/#owner","name":"SuperTranslator Inc."},{"@type":"WebSite","@id":"https://familytreeowl.com/#site","name":"Family Tree Owl","alternateName":"familytreeowl.com","url":"https://familytreeowl.com/","inLanguage":["en","uk","ru","he"],"publisher":{"@id":"https://familytreeowl.com/#owner"}},{"@type":"WebApplication","name":"Family Tree Owl","url":"https://familytreeowl.com/","inLanguage":"en","description":"Enter a name, a place and a rough year. Family Tree Owl looks through archives, old books and newspapers from all over the world and shows you the original pages.","applicationCategory":"ReferenceApplication","operatingSystem":"Any","browserRequirements":"JavaScript","image":"https://familytreeowl.com/icon-512.png","publisher":{"@id":"https://familytreeowl.com/#owner"},"offers":[{"@type":"Offer","name":"One search","price":"5.00","priceCurrency":"USD","description":"We find the document, or search is free. We only charge if we find a record about your ancestors."},{"@type":"Offer","name":"One Advanced search","price":"15.00","priceCurrency":"USD","description":"We find the document, or search is free. We only charge if we find a record about your ancestors."}]}]}</script><meta name="robots" content="noindex"/></head>
   <body>
+    <script>document.documentElement.classList.add('js')</script>
     <noscript>Please switch on JavaScript in your browser to use Family Tree Owl.</noscript>
-    <div id="root"></div>
-  <script src="/_expo/static/js/web/index-e2443d7e8395d5c69fe2e66c8401a895.js" defer></script>
+    <div id="root"><main id="intro"><h1>Find your ancestors in historical archives</h1><p>Enter a name, a place and a rough year. Family Tree Owl looks through archives, old books and newspapers from all over the world and shows you the original pages.</p><p>We find the document, or search is free. We only charge if we find a record about your ancestors.</p><p><a href="/about">How it works</a> · <a href="/support">Support</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Use</a></p></main></div>
+  <script src="/_expo/static/js/web/index-39a1b2a38f7eed8d786e113f47b24fc4.js" defer></script>
 </body>
 </html>

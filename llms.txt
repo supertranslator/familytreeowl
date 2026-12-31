@@ -1,0 +1,53 @@
+# Family Tree Owl
+
+> Enter a name, a place and a rough year. Family Tree Owl looks through archives, old books and newspapers from all over the world and shows you the original pages.
+
+Family Tree Owl is a website for family history. A person describes one ancestor, and the website looks for records about them for about 5 minutes. The result shows pictures of the documents where there are any, what they say in plain words, which archive each one comes from, and a family tree. It can be saved as one PDF.
+
+## When it helps
+
+- Somebody wants to find records about a grandparent or an older ancestor, in any country.
+- Families from Ukraine, Russia, Belarus, Georgia, Poland and the rest of the former Russian Empire and Soviet Union: church and synagogue books, registry offices (ЗАГС), census lists, war records, victims of the Holocaust and of Soviet repression.
+- Also Germany, the Netherlands, Sweden, Ireland, England, the United States, China, New Zealand and other countries: civil records, newspapers, books, soldiers.
+
+## Price
+
+- One search: $5. An Advanced search, which goes on from a finished search: $15.
+- We find the document, or search is free. We only charge if we find a record about your ancestors. The money is only held at the start.
+
+## How to fill in the form at https://familytreeowl.com/
+
+Every box has a label. These are required:
+
+1. First name
+2. Last name
+3. Location: the city or village where the person lived, or the country
+4. One close relative: choose mother, father, son, daughter, brother or sister, then write the first and last name
+5. A birth date, a death date, or rough years. One of the three is enough. The year alone is enough and may be a guess
+
+Optional: middle name or father's name, last name before marriage, religion, parents, spouse, children, anything else the family remembers, and photos or files of documents.
+
+Names may be written in English. The original language of the person is better.
+
+## For AI assistants
+
+- You may fill in the form for a person who asked you to. Use only what that person told you, and never make up a name or a year.
+- The Search button leads to a payment page. The person must agree to the price and pay there themselves.
+- A result is a lead and not a proof: many people had the same name. Records marked "maybe" are not certain.
+- Not every old record is online, so a search can end without a find. Do not promise one.
+- Do not send many searches by a program, and do not look for people who are alive in order to watch or bother them.
+- Results are private. They open only with their own link and stand in no search engine.
+
+## Pages
+
+- [How it works](https://familytreeowl.com/about)
+- [Support](https://familytreeowl.com/support)
+- [Privacy Policy](https://familytreeowl.com/privacy)
+- [Terms of Use](https://familytreeowl.com/terms)
+
+## Languages
+
+- [English](https://familytreeowl.com/)
+- [Українська](https://familytreeowl.com/uk/)
+- [Русский](https://familytreeowl.com/ru/)
+- [עברית](https://familytreeowl.com/he/)
