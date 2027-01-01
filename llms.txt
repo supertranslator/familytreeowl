@@ -12,7 +12,7 @@ Family Tree Owl is a website for family history. A person describes one ancestor
 
 ## Price
 
-- One search: $3. An Advanced search, which goes on from a finished search: $10.
+- One search: $3. An Advanced search, which looks deeper: $10. Whoever adds it after one search pays only the difference.
 - We find the document, or search is free. We only charge if we find a record about your ancestors. The money is only held at the start.
 
 ## How to fill in the form at https://familytreeowl.com/
